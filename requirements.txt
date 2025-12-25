@@ -1,0 +1,6 @@
+kivy>=2.0.0,<2.3.0
+yt-dlp>=2023.12.30
+certifi
+urllib3
+requests
+plyer
